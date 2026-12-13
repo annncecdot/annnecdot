@@ -2,7 +2,7 @@
 
 ### 🎓 Computer Science Student | Aspiring Developer
 
-I'm a Computer Science student at Universitas Nusa Cendana, Indonesia, currently learning programming and exploring different areas of technology.
+I'm a Computer Science student, currently learning programming and exploring different areas of technology.
 
 - 💻 Interested in Software Development
 - 🤖 Exploring AI and Machine Learning
