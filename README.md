@@ -1,4 +1,4 @@
-# Hi, I'm Soan 👋
+# Hi, I'm Ann 👋
 
 ### 🎓 Computer Science Student | Aspiring Developer
 
